@@ -1,7 +1,9 @@
 **_1. Business goals_**
 
 Our data comes from [chars74k](http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/). The dataset and experiments were mainly composed by Teo de Campos. 
+
 The business goal is to recognize characters in natural images.
+
 The business success criteria would be to recognize characters with at least 95% accuracy.
   
 **_2. Our situation assesment_**
