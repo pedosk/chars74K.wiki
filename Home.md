@@ -3,6 +3,6 @@ Project: [chars74k](http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/)
 
 ### [Business understanding](https://github.com/pedosk/chars74K/wiki/Business-understanding)
 
-### Data understanding
+### [Data understanding](https://github.com/pedosk/chars74K/wiki/Data-understanding)
 
 ### Project plan 
