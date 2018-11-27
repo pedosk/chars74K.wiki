@@ -9,4 +9,4 @@ Improve accuracy (Villem, 2h)
 
 Test (Eva-Maria, 1h)
 
-More tasks will be added during project development.
+_More tasks will be added during project development._
