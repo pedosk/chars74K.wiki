@@ -6,7 +6,7 @@ The business success criteria would be to recognize characters with at least 95%
   
 **_2. Our situation assesment_**
 
-From the client we have a collection of images (74 000).
+From the client we have a collection of images.
 
 We assume that the character given is either in the English alphabet or an Arabic numeral.
 
