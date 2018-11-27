@@ -1,4 +1,5 @@
-**_Initial list of tasks:_**
+**_Initial list of tasks_**
+
 Read data  (Eva-Maria, 2h)
 
 Transform data (Eva-Maria, 2.5h)
