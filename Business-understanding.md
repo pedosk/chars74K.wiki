@@ -12,7 +12,7 @@ We assume that the character given is either in the English alphabet or an Arabi
 
 There are no direct risks regarding this project and the project also doesn't have any specific terminology, that needs to be explained.
 
-Benefit of our project would be that if used right, it could help to identify data from images. Projects only cost is our free time.
+Benefit of our project would be that if used right, it could help to identify data from images. Project only cost is our free time.
                 
 **_3. Data-mining goals_**
 
