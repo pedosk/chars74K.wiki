@@ -5,4 +5,4 @@ Project: [chars74k](http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/)
 
 ### [Data understanding](https://github.com/pedosk/chars74K/wiki/Data-understanding)
 
-### Project plan 
+### [Project plan] (https://github.com/pedosk/chars74K/wiki/Project-plan)
